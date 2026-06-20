@@ -1,0 +1,153 @@
+# 🏏 Cricket Match Outcome Prediction System
+
+## Overview
+
+The Cricket Match Outcome Prediction System is an interactive web application developed using Python and Streamlit. The project predicts the winning probability of a cricket team during a match based on various match parameters such as target score, current score, wickets lost, and overs remaining.
+
+The application provides real-time match analysis, calculates important cricket metrics, and displays the results through an easy-to-use dashboard with graphical visualization.
+
+---
+
+## Features
+
+* Live Match Prediction
+* Winning Probability Calculation
+* Current Run Rate (CRR)
+* Required Run Rate (RRR)
+* Predicted Final Score
+* Team Scorecard Dashboard
+* Interactive Probability Graph
+* IPL-Themed User Interface
+* Real-Time Match Analysis
+
+---
+
+## Technologies Used
+
+* Python
+* Streamlit
+* Matplotlib
+* Random Module
+
+---
+
+## Project Workflow
+
+1. User enters match details:
+
+   * Batting Team
+   * Target Score
+   * Current Score
+   * Wickets Lost
+   * Overs Left
+
+2. The system calculates:
+
+   * Runs Needed
+   * Current Run Rate
+   * Required Run Rate
+   * Predicted Score
+
+3. A winning probability is generated using match statistics.
+
+4. Results are displayed through:
+
+   * Scorecards
+   * Metrics Dashboard
+   * Probability Graph
+
+---
+
+## Formula Used
+
+### Current Run Rate
+
+CRR = Current Score / Overs Completed
+
+### Required Run Rate
+
+RRR = Runs Needed / Overs Left
+
+### Winning Probability
+
+The probability is calculated based on:
+
+* Required Run Rate
+* Wickets Lost
+* Remaining Overs
+
+The result is normalized between 0% and 100%.
+
+---
+
+## Project Structure
+
+```text
+Cricket-Match-Prediction/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── assets/
+```
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/cricket-match-prediction.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd cricket-match-prediction
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## Future Enhancements
+
+* Machine Learning-based Predictions
+* Historical IPL Data Integration
+* Live API Support
+* Team Performance Analysis
+* Powerplay and Death Overs Analysis
+* Advanced Interactive Dashboard
+* Match Simulation Engine
+
+---
+
+## Applications
+
+* Sports Analytics
+* Cricket Match Forecasting
+* Educational Data Science Projects
+* Machine Learning Demonstrations
+* Real-Time Sports Dashboards
+
+---
+
+## Conclusion
+
+The Cricket Match Outcome Prediction System demonstrates how data analytics and probability-based calculations can be used to analyze cricket matches. The project provides an engaging user experience through a modern Streamlit interface and offers valuable insights into match situations using real-time calculations and visualizations.
+
+Developed by:
+**Adhiban Chakkaravarthy**
+B.Tech Artificial Intelligence and Data Science
+Peri Institute of Technology
